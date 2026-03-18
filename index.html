@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetaPlan Solutions — Python Automation &amp; Data Pipelines</title>
+    <meta name="description" content="Professional Python automation, data pipelines, ML systems, and web applications.">
+    <meta property="og:title" content="MetaPlan Solutions">
+    <meta property="og:description" content="Python Automation · Data Pipelines · ML Systems · Web Apps">
+    <meta property="og:image" content="assets/og-image.png">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="hero">
+        <h1>MetaPlan Solutions</h1>
+        <p class="tagline">Python Automation · Data Pipelines · ML Systems · Web Apps</p>
+        <p class="value-prop">We build reliable data systems, automation tools, and web applications that solve real business problems.</p>
+        <a href="#projects" class="cta-btn">View Projects</a>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="automation">Automation</button>
+            <button class="filter-btn" data-filter="dashboards">Dashboards</button>
+            <button class="filter-btn" data-filter="apis">APIs</button>
+        </div>
+        <div class="grid">
+            <div class="project-card" data-category="automation">
+                <div class="card-screenshot"><img src="assets/screenshots/news-aggregator.png" alt="News Aggregator"></div>
+                <h3>Multi-Source News Aggregator</h3>
+                <p>Scrapes 3+ news sources, deduplicates articles, stores in SQLite with full-text search.</p>
+                <div class="tags"><span>Python</span><span>BeautifulSoup</span><span>SQLite</span></div>
+                <button class="card-toggle">More</button>
+                <div class="card-details">
+                    <ul><li>Pluggable source adapters (RSS, HTML, JSON API)</li><li>Fuzzy title deduplication</li><li>CSV/JSON export</li><li>Rate limiting with retry</li></ul>
+                    <a href="https://github.com/metaplansolutions/news-aggregator" class="btn-link">View Code →</a>
+                </div>
+            </div>
+            <div class="project-card" data-category="automation">
+                <div class="card-screenshot"><img src="assets/screenshots/sec-filing-processor.png" alt="SEC Filing Processor"></div>
+                <h3>SEC Filing Processor</h3>
+                <p>Pulls SEC EDGAR financials via JSON API, normalizes data, generates YoY reports.</p>
+                <div class="tags"><span>Python</span><span>pandas</span><span>SEC EDGAR</span></div>
+                <button class="card-toggle">More</button>
+                <div class="card-details">
+                    <ul><li>EDGAR Company Facts API integration</li><li>Quarter-over-quarter comparison reports</li><li>Configurable company watchlist</li></ul>
+                    <a href="https://github.com/metaplansolutions/sec-filing-processor" class="btn-link">View Code →</a>
+                </div>
+            </div>
+            <div class="project-card" data-category="dashboards">
+                <div class="card-screenshot"><img src="assets/screenshots/stock-dashboard.png" alt="Stock Dashboard"></div>
+                <h3>Real-Time Stock Dashboard</h3>
+                <p>Flask dashboard with interactive Chart.js charts, portfolio tracker, and watchlist alerts.</p>
+                <div class="tags"><span>Flask</span><span>Chart.js</span><span>yfinance</span></div>
+                <button class="card-toggle">More</button>
+                <div class="card-details">
+                    <ul><li>REST API backend</li><li>Portfolio P&amp;L tracking</li><li>Auto-refresh polling</li><li>Accessible dark theme</li></ul>
+                    <a href="https://github.com/metaplansolutions/stock-dashboard" class="btn-link">View Code →</a>
+                </div>
+            </div>
+            <div class="project-card" data-category="dashboards">
+                <div class="card-screenshot"><img src="assets/screenshots/task-management-app.png" alt="Task Management App"></div>
+                <h3>Task Management API + Frontend</h3>
+                <p>FastAPI backend with auto-generated docs, vanilla JS SPA frontend, session auth.</p>
+                <div class="tags"><span>FastAPI</span><span>SQLAlchemy</span><span>Vanilla JS</span></div>
+                <button class="card-toggle">More</button>
+                <div class="card-details">
+                    <ul><li>Full CRUD with filtering</li><li>OpenAPI docs at /docs</li><li>CSV export</li><li>Session-based authentication</li></ul>
+                    <a href="https://github.com/metaplansolutions/task-management-app" class="btn-link">View Code →</a>
+                </div>
+            </div>
+            <div class="project-card" data-category="apis">
+                <div class="card-screenshot"><img src="assets/screenshots/webhook-relay.png" alt="Webhook Relay"></div>
+                <h3>Webhook Relay Service</h3>
+                <p>Receives webhooks, transforms payloads, forwards to destinations with retry logic.</p>
+                <div class="tags"><span>FastAPI</span><span>HMAC</span><span>Webhooks</span></div>
+                <button class="card-toggle">More</button>
+                <div class="card-details">
+                    <ul><li>GitHub → Slack transforms</li><li>HMAC signature verification</li><li>Exponential backoff retry</li><li>Audit log dashboard</li></ul>
+                    <a href="https://github.com/metaplansolutions/webhook-relay" class="btn-link">View Code →</a>
+                </div>
+            </div>
+            <div class="project-card" data-category="apis">
+                <div class="card-screenshot"><img src="assets/screenshots/data-sync-tool.png" alt="Data Sync Tool"></div>
+                <h3>Data Sync Tool</h3>
+                <p>Two-way CSV ↔ SQLite sync with one-way API push, change detection, and dry-run mode.</p>
+                <div class="tags"><span>Python</span><span>pandas</span><span>REST API</span></div>
+                <button class="card-toggle">More</button>
+                <div class="card-details">
+                    <ul><li>Hash-based change detection</li><li>Dry-run preview</li><li>Sync history log</li><li>Bundled mock API</li></ul>
+                    <a href="https://github.com/metaplansolutions/data-sync-tool" class="btn-link">View Code →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>About</h2>
+        <p>MetaPlan Solutions builds reliable software for businesses that need automation, data processing, and custom tooling.</p>
+        <h3>Services</h3>
+        <ul>
+            <li>Python automation &amp; scripting</li>
+            <li>Data pipelines &amp; ETL</li>
+            <li>Web scraping &amp; data collection</li>
+            <li>Dashboard &amp; web app development</li>
+            <li>API integration &amp; webhook systems</li>
+        </ul>
+        <h3>Find Us</h3>
+        <p>
+            <a href="https://www.upwork.com/agencies/metaplansolutions">Upwork</a> ·
+            <a href="https://contra.com/metaplansolutions">Contra</a> ·
+            <a href="mailto:metaplansolutions@pm.me">Email</a>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 MetaPlan Solutions LLC · <a href="https://github.com/metaplansolutions">GitHub</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
